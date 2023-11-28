@@ -40,22 +40,14 @@ Seeking to advance the acceptance, performance, reliability and minimize risk/co
 If there is ever a conflict between calendar invites, the OCP Project Calendar info on the website prevails. This call is open to the public.
 
 **Tentative Call info:**
-
-OCP Admin is inviting you to a scheduled Zoom meeting.
-
-Topic: OCP CE - Advanced Cooling Facilities
-Time: Dec 30, 2030 09:00 AM Pacific Time (US and Canada)
-
 * [Join Zoom Meeting](https://opencompute-org.zoom.us/j/81081031118?pwd=T1h3RjlmR0czREJmemQ2VGRGS0NTQT09)
 * Meeting ID: 810 8103 1118
 * Passcode: 408346
 
----
 One tap mobile
 * +16469313860,,81081031118# US
 * +19292056099,,81081031118# US (New York)
 
----
 Dial by your location
 * 929-205-6099 US (New York)
 * 301-715-8592 US (Washington DC)
