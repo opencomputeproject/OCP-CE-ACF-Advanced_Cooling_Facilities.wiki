@@ -1,8 +1,8 @@
-# Welcome to the OCP Advanced Cooling Facilities (ACF) Incubation Subproject WIKI!
+# Welcome to the OCP Advanced Cooling Facilities (ACF) Subproject WIKI!
 
 This Project is open to the public and we welcome all those who would like to be involved.
   
-**Mission:** The Advanced Cooling Facilities Incubation Subproject mission is to develop best practices, create collaboration documents and common guidelines facilitating the integration of Advanced Cooling Solutions into Data Center Facilities.
+**Mission:** The Advanced Cooling Facilities Subproject mission is to develop best practices, create collaboration documents and common guidelines facilitating the integration of Advanced Cooling Solutions into Data Center Facilities.
 
 Seeking to advance the acceptance, performance, reliability and minimize risk/cost of Advanced Cooling Solutions into any data center facility, but especially OCP Ready™ facilities.
 
