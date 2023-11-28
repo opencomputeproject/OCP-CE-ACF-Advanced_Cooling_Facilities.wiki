@@ -57,13 +57,12 @@ One tap mobile
 
 ---
 Dial by your location
-* [New York](tel:9292056099)
-* <a href="tel:9292056099">New York</a>
-* <a href="tel:3017158592">Washington DC</a>
-* <a href="tel:3126266799">Chicago</a>
-* <a href="tel:2532158782">Tacoma</a>
-* <a href="tel:3462487799">Houston</a>
-* <a href="tel:6699006833">San Jose</a>
+* 929-205-6099 US (New York)
+* 301-715-8592 US (Washington DC)
+* 312-626-6799 US (Chicago)
+* 253-215-8782 US (Tacoma)
+* 346-248-7799 US (Houston)
+* 669-900-6833 US (San Jose)
 * Meeting ID: 810 8103 1118
 * [Find your local number](https://opencompute-org.zoom.us/u/kzkMNeWpQ)
 
