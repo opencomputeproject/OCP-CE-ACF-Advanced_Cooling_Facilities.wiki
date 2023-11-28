@@ -57,15 +57,13 @@ One tap mobile
 
 ---
 Dial by your location
-* +1 929 205 6099 US (New York)
-* +1 301 715 8592 US (Washington DC)
-* +1 312 626 6799 US (Chicago)
-* +1 253 215 8782 US (Tacoma)
-* +1 346 248 7799 US (Houston)
-* +1 669 900 6833 US (San Jose)
-
+* [New York](tel:9292056099)
+* [Washington DC](tel:3017158592)
+* [Chicago](tel:3126266799)
+* [Tacoma](tel:2532158782)
+* [Houston](tel:3462487799)
+* [San Jose](tel:6699006833)
 * Meeting ID: 810 8103 1118
-
 * [Find your local number](https://opencompute-org.zoom.us/u/kzkMNeWpQ)
 
 If there is a cancellation, we will try our best to cancel \>24hrs before the meeting by the calendars above.
