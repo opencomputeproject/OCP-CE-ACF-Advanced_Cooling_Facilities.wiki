@@ -12,7 +12,7 @@ Seeking to advance the acceptance, performance, reliability and minimize risk/co
 
 ### Sub-project Leads
 * [John Menoche](mailto:john.menoche@ocproject.net) (Vertiv)
-* Cosimo Peccioli (Alfa Laval)
+* [Saket Karajgikar](mailto:saket.karajgikar@ocproject.net) (Meta)
 
 ## Current Workstreams
 * [Guidelines for Connection of Advanced Cooling Solutions (ACS) to Data Center Facility Water Systems](https://docs.google.com/document/d/1oo5rQCrzQ4KpPwr-nh7hsG__4NWUX-vCPsStZ9DQt5Y/edit?usp=sharing) OCP guidance on standardized methods of connecting of liquid cooled IT to cooling loops. All are welcome to comment.
