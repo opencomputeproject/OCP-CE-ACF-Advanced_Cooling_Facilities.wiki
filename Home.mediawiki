@@ -1,0 +1,195 @@
+==Welcome==
+
+:Welcome to the OCP '''Advanced Cooling Facilities (ACF)''' '''Incubation Subproject'''.
+
+:This Project is open to the public and we welcome all those who would like to be involved.
+
+:'''Mission:''' The Advanced Cooling Facilities Incubation Subproject mission is to develop best practices, create collaboration documents and common guidelines facilitating the integration of Advanced Cooling Solutions into Data Center Facilities. 
+
+Seeking to advance the acceptance, performance, reliability and minimize risk/cost of Advanced Cooling Solutions into any data center facility, but especially OCP Ready™ facilities.
+
+:Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+
+==Project Leadership==
+
+==== Sub-project Leads ====
+:- [mailto:john.menoche@ocproject.net John Menoche](Vertiv)
+:- [mailto:saket.karajgikar@ocproject.net Saket Karajgikar](Meta)
+:- [mailto:charles.freda@ocproject.net Charles Freda](GF Piping Systems)
+
+== Current Workstreams ==
+
+:- [https://docs.google.com/document/d/1oo5rQCrzQ4KpPwr-nh7hsG__4NWUX-vCPsStZ9DQt5Y/edit?usp=sharing Guidelines for Connection of Advanced Cooling Solutions (ACS) to Data Center Facility Water Systems] OCP guidance on standardized methods of connecting of liquid cooled IT to cooling loops. All are welcome to comment.
+
+:- [https://docs.google.com/document/d/1h7dv_bP3Yc7ASUARkNXxz6P557mS3s6Ame8GH3vhfFw/edit?usp=sharing Data Center Liquid Distribution Guidance & Reference Designs]  OCP Guidance, Reference Designs – Adding Liquid Cooling loops to Data Centers. All are welcome to comment.
+
+:- BIM Standards
+
+:- CDU 'from scratch' paper
+
+==Documents==
+:- [https://docs.google.com/presentation/d/1606wDgnx9aIxIzHFJakXUZEGeI1xEELFbMQijcAizIU/edit?usp=sharing ACF Overview]
+:- [https://drive.google.com/file/d/1xhzqALSL-z7N5RADNMGwzZn8AQNEBhLp/view?usp=sharing ACF Presentation to OCP IC]
+:- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/dd77ae43befaecae3fea86520edcfb35d213f554.pdf DCF Consolidated Charter]
+:- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
+:- [https://docs.google.com/document/d/1O0IMKECx4zOPpgnmHgomSbipo-_hsdzrSm1Ree64EPI/edit Reliability Science Paper: Defining "Mission Critical" Performance]  
+
+==Get Involved==
+
+:- [https://ocp-all.groups.io/g/ocp-acf ACF Mailing List]
+:- [http://www.opencompute.org/projects/datacenter/ OCP DCF Website]
+:- [http://opencompute.org/projects/projects-calendar/ OCP Projects Calendar]
+
+==Regular Project Calls==
+
+:- This project currently meets every other Tuesday at 1100 ET
+
+Call-in info and source of truth @ https://www.opencompute.org/projects/heat-reuse-incubation  <br> If there is ever a conflict between calendar invites, the OCP Project Calendar info on the website prevails.  This call is open to the public. <br>
+
+
+'''Tentative Call info:'''
+
+Please join the  meeting from your computer, tablet or smartphone.
+
+https://opencompute-org.zoom.us/j/81081031118?pwd=T1h3RjlmR0czREJmemQ2VGRGS0NTQT09
+
+Join Zoom Meeting
+https://opencompute-org.zoom.us/j/81081031118?pwd=T1h3RjlmR0czREJmemQ2VGRGS0NTQT09
+
+Meeting ID: 810 8103 1118
+Passcode: 408346
+
+If there is a cancellation, we will try our best to cancel >24hrs before the meeting by the calendars above.
+
+Meeting minutes is sent out in mailing list.
+
+==Recordings & Notes from Past Calls==
+
+=2024=
+:- [https://www.youtube.com/watch?v=3cztOyuLp-Q Jun 18, 2024]
+:- [https://www.youtube.com/watch?v=E3JGQir8giU Jun 04, 2024]
+:- [https://www.youtube.com/watch?v=sRSbOIWeQUY May 07, 2024]
+:- [https://www.youtube.com/watch?v=wmYsyS96Ick Apr 09, 2024]
+:- [https://www.youtube.com/watch?v=ilEKxp6h4c8 Mar 26, 2024]
+:- [https://www.youtube.com/watch?v=hIeV4lU1OzY Mar 12, 2024]
+:- [https://www.youtube.com/watch?v=FUIRDbACL9E Feb 27, 2024]
+:- [https://www.youtube.com/watch?v=2dUQf2702oQ Jan 30, 2024]
+:- [https://www.youtube.com/watch?v=sh3SdhrmXu0 Jan 16, 2024]
+
+=2023=
+:- [https://www.youtube.com/watch?v=qasUWlcPsso Dec 19, 2023]
+:- [https://www.youtube.com/watch?v=mEO3xbrpJdc Dec 05, 2023]
+:- [https://www.youtube.com/watch?v=mJgy34f9nRk Nov 07, 2023]
+:- [https://www.youtube.com/watch?v=bDs0exzbOus Oct 10, 2023]
+:- [https://www.youtube.com/watch?v=zbCXCvdimZ4 Sep 26, 2023]
+:- [https://www.youtube.com/watch?v=jYUZZoCksx8 Sep 12, 2023]
+:- [https://www.youtube.com/watch?v=O7FMSl8pRho Aug 29, 2023]
+:- [https://www.youtube.com/watch?v=v4IcaChtLR0 August 1, 2023]
+:- [https://www.youtube.com/watch?v=OFQ5HbfuhWY July 18, 2023]
+:- [https://www.youtube.com/watch?v=CAuYxKkhJa4 July 11, 2023]
+:- [https://www.youtube.com/watch?v=zjgyIuBzb4g June 13, 2023]
+:- [https://www.youtube.com/watch?v=waQ_CX3_ILU June 6, 2023]
+:- [https://www.youtube.com/watch?v=WT9JF_X-p5k May 23, 2023]
+:- [https://www.youtube.com/watch?v=TXO7Nkx7n50 May 16, 2023]
+:- [https://www.youtube.com/watch?v=_IA4Qx7dbyM May 9, 2023]
+:- [https://www.youtube.com/watch?v=Y21WCjylQ0s May 2, 2023]
+:- [https://www.youtube.com/watch?v=3cj5sNcAKNk April 25, 2023]
+:- [https://www.youtube.com/watch?v=xwZBoGx34ls April 4, 2023]
+:- [https://www.youtube.com/watch?v=TMNAYWzNmE4 March 28, 2023]
+:- [https://www.youtube.com/watch?v=ypYwKNGBTj8 March 21, 2023]
+:- [https://www.youtube.com/watch?v=_B-cPhTM6zQ March 14, 2023]
+:- [https://www.youtube.com/watch?v=Nh_trz-ynS4 March 7, 2023]
+:- [https://www.youtube.com/watch?v=t-oZbvxVcjo Feb 21, 2023]
+:- [https://www.youtube.com/watch?v=iO99U-O9a1I Feb 16, 2023]
+:- [https://www.youtube.com/watch?v=mcRBULu9dq0 Jan 31, 2023]
+:- [https://www.youtube.com/watch?v=aa-1lvtf-dU Jan 24, 2023]
+:- [https://www.youtube.com/watch?v=RGqHJo4LZOc Jan 10, 2023]
+
+=2022=
+:- [https://www.youtube.com/watch?v=98Gj7Gq8xa4 November 8th, 2022]
+:- [https://www.youtube.com/watch?v=SAaQ4Wf-NMA October 11th, 2022]
+:- September, 13, 2022 Recording, [https://docs.google.com/document/d/18WA2jQix71yE3oOZN1DauPeHn1kaaPv3u6zSg7gPa_I/edit?usp=sharing Notes]
+:- [https://www.youtube.com/watch?v=JoXxnC5UPPA August 16th, 2022]  
+:- [https://www.youtube.com/watch?v=qN_JOnzCpK0 July 19th, 2022]  
+:- [https://www.youtube.com/watch?v=ZvkMp0oc1rI July 7th, 2022]  ACF APAC Call
+:- [https://www.youtube.com/watch?v=hjsSdnTerWc July 5th, 2022]
+:- [https://www.youtube.com/watch?v=4EQvqilr2Js June 21st, 2022]
+:- Not recorded June 7th, 2022
+:- [https://www.youtube.com/watch?v=xvLV58KhGJ8 May 5th, 2022] ACF APAC Call
+:- [https://www.youtube.com/watch?v=-nhp8JxsnYg May 3rd, 2022]
+:- [https://www.youtube.com/watch?v=m1wRDq8BFP8 April 12th, 2022]
+:- [https://www.youtube.com/watch?v=9ohO1oJDnM8 April 7th, 2022] ACF APAC Call
+:- [https://www.youtube.com/watch?v=oiONxNgMyr0 March 29th, 2022]
+:- [https://www.youtube.com/watch?v=8PuRnt7AtR8 March 15th, 2022]
+:- [https://www.youtube.com/watch?v=KVasPKTL1ow March 3rd, 2022] ACF APAC Call
+:- [https://www.youtube.com/watch?v=isT9PrwXJzY March 1st, 2022]
+:- [https://www.youtube.com/watch?v=ce_FHgsCBaI February 15th, 2022]
+:- [https://www.youtube.com/watch?v=YYtU1OQWkj4 January 25th, 2022]
+:- [https://www.youtube.com/watch?v=kqrS94T8dBo February 1st, 2022]
+:- [https://www.youtube.com/watch?v=hcEsSlZ1D38 January 18th, 2022]
+:- [https://www.youtube.com/watch?v=BtEdX6QNo9U January 11th, 2022]
+
+=2021=
+:- [https://www.youtube.com/watch?v=ZD9F-SJMfyA December 21st, 2022]
+:- [https://www.youtube.com/watch?v=nYzAB8zvg3k December 14th, 2021]
+:- [https://www.youtube.com/watch?v=9tRqJbytYd8 December 7th, 2021]
+:- [https://www.youtube.com/watch?v=4nzYYtLW1kI November 30th, 2021]
+:- November 23rd, 2021: Call Not Recorded
+:- [https://www.youtube.com/watch?v=8tqti2tILNY November 16th, 2021]
+:- November 9th 2021: Call Canceled (OCP Global Summit)
+:- [https://www.youtube.com/watch?v=ROpNccCzdrw November 2nd, 2021]
+:- [https://www.youtube.com/watch?v=obsWGm1fI1Y October 26th, 2021]
+:- [https://www.youtube.com/watch?v=lVRWTLf2rN8 October 19th, 2021]
+:- [https://www.youtube.com/watch?v=WMZEFs7af7c October 12th, 2021]
+:- [https://www.youtube.com/watch?v=1flMXTzz8HY October 5th, 2021]
+:- [https://www.youtube.com/watch?v=CHF5Pkn6zr4 September 28th, 2021]
+:- [https://www.youtube.com/watch?v=r7OJpCUpChU September 21st, 2021]
+:- September 14th, 2021: Call Not Recorded
+:- [https://www.youtube.com/watch?v=CoenidVd2A4 September 7th, 2021]
+:- [https://www.youtube.com/watch?v=znLX3hO8sWc August 31st, 2021]
+:- [https://www.youtube.com/watch?v=_7QRiz2nTj4 August 3rd, 2021]
+:- [https://www.youtube.com/watch?v=bhDpgJzUgKA July 27th, 2021]
+:- [https://www.youtube.com/watch?v=alu44q5zJVY July 20th, 2021]
+:- [https://www.youtube.com/watch?v=N1MSz8-hCQg July 13th, 2021]
+:- [https://www.youtube.com/watch?v=vcqY_aT8cLU July 6th, 2021]
+:- [https://www.youtube.com/watch?v=PbM-9vlOwZY June 29th, 2021]
+:- [https://www.youtube.com/watch?v=wtNPxZzv2fo June 22nd, 2021]
+:- [https://www.youtube.com/watch?v=DJjQAZJPBZI June 8th, 2021]
+:- [https://www.youtube.com/watch?v=bRpw8mDTLg0 June 1st, 2021]
+:- [https://www.youtube.com/watch?v=RPGTJ6OaeJ4 May 25th, 2021]
+:- [https://www.youtube.com/watch?v=zQ4EiO45cIs May 18th, 2021]
+:- [https://www.youtube.com/watch?v=MxA8tGyMWBg May 11th, 2021]
+:- [https://www.youtube.com/watch?v=gsgF5H-FyMA May 4th, 2021]
+:- [https://www.youtube.com/watch?v=Hs4Ri2Fy0vI April 27th, 2021]
+:- [https://www.youtube.com/watch?v=0bMVzmoyzTQ April 20th, 2021]
+:- [https://www.youtube.com/watch?v=HbWQLgF2KV0 April 13th, 2021]
+:- [https://www.youtube.com/watch?v=S1ccqX-xlZc April 6th, 2021]
+:- [https://www.youtube.com/watch?v=su1fovbt6as March 30th, 2021]
+:- [https://www.youtube.com/watch?v=dwJAgYj_LC8 March 24th, 2021]
+:- [https://www.youtube.com/watch?v=UXKKC4vQZ7M March 16th, 2021]
+:- [https://www.youtube.com/watch?v=_m0Ym2lu-JQ March 9th, 2021]
+:- [https://www.youtube.com/watch?v=nRDw_33rcUo March 2nd, 2021]
+:- [https://www.youtube.com/watch?v=j03WFAX95-w February 23rd, 2021]
+:- [https://www.youtube.com/watch?v=a8LzmT0_y5I February 16th, 2021]
+:- [https://www.youtube.com/watch?v=han9IY7Eqyo February 9th, 2021]
+:- [https://www.youtube.com/watch?v=3r4O810Ee9s February 2nd, 2021]
+:- [https://www.youtube.com/watch?v=mH1b64roT98 January 26th, 2021]
+:- [https://www.youtube.com/watch?v=-CzVS--dfxM January 12th, 2021]
+=2020=
+:- [https://www.youtube.com/watch?v=aWFs1wCsxM0 December 15th, 2020]
+:- [https://www.youtube.com/watch?v=4TL7ksE0Zkk December 8th, 2020]
+:- [https://www.youtube.com/watch?v=GGd8HUKoPwc December 1st, 2020]
+:- [https://www.youtube.com/watch?v=_E04F1I3Ll8 November 24th, 2020]
+:- [https://www.youtube.com/watch?v=KFwe1ySxFzU November 3rd, 2020]
+:- [https://www.youtube.com/watch?v=iDiJ5R-oJ4Q October 27th, 2020]
+:- [https://www.youtube.com/watch?v=MvTXekCJC0g October 20th, 2020]
+:- [https://www.youtube.com/watch?v=RNNCmatd7qk October 13th, 2020]
+:- [https://www.youtube.com/watch?v=dDehr_v9D58 October 6th, 2020]
+:- [https://www.youtube.com/watch?v=XdA7nJmefwc September 29th, 2020]
+:- [https://www.youtube.com/watch?v=kHkTWs--oHQ September 15th, 2020]
+:- [https://www.youtube.com/watch?v=4XcemT_2uNM September 8th, 2020]
+:- [https://www.youtube.com/watch?v=pwPCsqXVJgU September 1st, 2020]
+:- [https://www.youtube.com/watch?v=jgDw4eZ8haY August 25th, 2020]
+:- [https://www.youtube.com/watch?v=gZW67QoP27k August 18th, 2020]
+:- [https://www.youtube.com/watch?v=joG8p9CLpZs August 11th, 2020 Recording] & [https://docs.google.com/document/d/1yH45qtBagxq_8jXlMRE84krfiqgYiwKtHRAFKGai62k/edit?usp=sharing Notes]
+:- [https://www.youtube.com/watch?v=JYxEOZRdaxg August 4th, 2020]
