@@ -66,6 +66,9 @@ Meeting minutes is sent out in mailing list.
 ==Recordings & Notes from Past Calls==
 
 =2024=
+:- [https://www.youtube.com/watch?v=TbM4jntGWLU Sep 03, 2024]
+:- [https://www.youtube.com/watch?v=md4OVzEIpEI Aug 13, 2024]
+:- [https://www.youtube.com/watch?v=xtUhbkBG19U Aug 06, 2024]
 :- [https://www.youtube.com/watch?v=3cztOyuLp-Q Jun 18, 2024]
 :- [https://www.youtube.com/watch?v=E3JGQir8giU Jun 04, 2024]
 :- [https://www.youtube.com/watch?v=sRSbOIWeQUY May 07, 2024]
