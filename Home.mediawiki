@@ -32,7 +32,8 @@ Seeking to advance the acceptance, performance, reliability and minimize risk/co
 :- [https://drive.google.com/file/d/1xhzqALSL-z7N5RADNMGwzZn8AQNEBhLp/view?usp=sharing ACF Presentation to OCP IC]
 :- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/dd77ae43befaecae3fea86520edcfb35d213f554.pdf DCF Consolidated Charter]
 :- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
-:- [https://docs.google.com/document/d/1O0IMKECx4zOPpgnmHgomSbipo-_hsdzrSm1Ree64EPI/edit Reliability Science Paper: Defining "Mission Critical" Performance]  
+:- [https://docs.google.com/document/d/1O0IMKECx4zOPpgnmHgomSbipo-_hsdzrSm1Ree64EPI/edit Reliability Science Paper: Defining "Mission Critical" Performance]
+:- [https://drive.google.com/file/d/1amueERwN5f9KfHnVjifniU4sYAT__JiH/view?usp=sharing DRAFT-30C Durable Coolant WhitePaper Rev0.2]
 
 ==Get Involved==
 
@@ -66,6 +67,10 @@ Meeting minutes is sent out in mailing list.
 ==Recordings & Notes from Past Calls==
 
 =2024=
+:- [https://www.youtube.com/watch?v=vrq-qEsoHn4 Dec 16, 2024]
+:- [https://www.youtube.com/watch?v=5l4wNdfQ9ic Dec 03, 2024]
+:- [https://www.youtube.com/watch?v=vyd7687GrSw Nov 05, 2024]
+:- [https://www.youtube.com/watch?v=SVz6D5wnQeA Oct 01, 2024]
 :- [https://www.youtube.com/watch?v=TbM4jntGWLU Sep 03, 2024]
 :- [https://www.youtube.com/watch?v=md4OVzEIpEI Aug 13, 2024]
 :- [https://www.youtube.com/watch?v=xtUhbkBG19U Aug 06, 2024]
